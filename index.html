@@ -403,6 +403,8 @@ h1,h2,h3,p{margin:0}
 .press-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(11,11,9,.55))}
 .press-photo__badge{position:absolute;left:2rem;bottom:2rem;z-index:1;display:inline-flex;align-items:center;gap:.8rem;padding:1rem 1.6rem .8rem;background:var(--spotlight);color:var(--on-spotlight);font-family:var(--font-display);font-size:1.8rem;line-height:1;letter-spacing:.06em;text-transform:uppercase}
 .press-photo__badge svg{width:1.4rem;height:1.4rem}
+.press-photo__credit{position:absolute;right:1.2rem;bottom:1rem;z-index:1;font-size:1.1rem;letter-spacing:.04em;color:rgba(242,237,218,.8)}
+.podcast .press-photo{aspect-ratio:1505/941}
 .press-photo:hover img,.article a:hover .press-photo img{transform:scale(1.04);filter:saturate(1.05)}
 .podcast .press-photo{width:calc(100% + 8rem);margin:-3.6rem -4rem 2rem}
 .article--photo a{padding-top:0}
@@ -725,7 +727,8 @@ h1,h2,h3,p{margin:0}
           <p class="press__label">Listen</p>
           <article class="podcast">
             <a class="press-photo" href="https://www.timesofisrael.com/still-life-in-israel-in-film-am-i-cancelled-yet-michael-rapaport-makes-no-apologies/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-              <img src="img/rapaport-ruth-mural.webp" alt="" width="1100" height="734" loading="lazy">
+              <img src="https://static-cdn.toi-media.com/www/uploads/2026/11/3-11-e1795978271542.jpg" alt="" width="1505" height="941" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='img/rapaport-ruth-mural.webp'">
+              <span class="press-photo__credit">Image: The Times of Israel</span>
               <span class="press-photo__badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z" fill="currentColor"/></svg>Listen</span>
             </a>
             <p class="podcast__meta">Podcast &middot; Nov 30, 2026</p>
@@ -741,7 +744,7 @@ h1,h2,h3,p{margin:0}
           <ul class="articles">
             <li class="article article--photo">
               <a href="https://www.ynet.co.il/entertainment/article/yokra14967097" target="_blank" rel="noopener">
-                <span class="press-photo press-photo--article"><img src="img/mike-speech.webp" alt="" width="1440" height="810" loading="lazy"><span class="press-photo__badge">Read <span aria-hidden="true">&#8599;</span></span></span>
+                <span class="press-photo press-photo--article"><img src="https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/23/HyjI1CZk7e/HyjI1CZk7e_0_0_1920_1080_0_x-large.jpg" alt="" width="1024" height="576" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='img/mike-speech.webp'"><span class="press-photo__credit">Photo: ynet</span><span class="press-photo__badge">Read <span aria-hidden="true">&#8599;</span></span></span>
                 <span class="article__outlet">Yedioth Ahronoth &middot; ynet</span>
                 <span class="article__title">Michael Rapaport on the price he paid for supporting Israel</span>
                 <span class="article__meta">Nov 29, 2026 &middot; In Hebrew <span class="article__read">Read <span aria-hidden="true">&#8599;</span></span></span>
