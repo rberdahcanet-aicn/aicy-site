@@ -389,7 +389,11 @@ h1,h2,h3,p{margin:0}
 @media (max-width:767px){.marquee img{height:18rem}}
 
 /* ---------- press (haze block) ---------- */
-.press{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4rem 6.4rem;align-items:start}
+.press{display:grid;grid-template-columns:minmax(0,1fr);gap:7.2rem;align-items:start}
+.podcasts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3.2rem;align-items:stretch}
+.podcasts .podcast__btn{margin-top:auto}
+.podcasts .podcast__who{margin-bottom:1.6rem}
+.articles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3.2rem}
 .press__label{font-weight:500;font-size:1.4rem;letter-spacing:.16em;text-transform:uppercase;color:var(--on-light-muted);padding-bottom:1.2rem;margin-bottom:2.4rem;border-bottom:.2rem solid var(--on-spotlight)}
 .podcast{display:flex;flex-direction:column;align-items:flex-start;gap:1rem;padding:3.6rem 4rem 4rem;background:var(--stage);color:var(--ink);border-top:.6rem solid var(--spotlight)}
 .podcast__meta{font-weight:500;font-size:1.4rem;letter-spacing:.16em;text-transform:uppercase;color:var(--spotlight)}
@@ -404,12 +408,12 @@ h1,h2,h3,p{margin:0}
 .press-photo__badge{position:absolute;left:2rem;bottom:2rem;z-index:1;display:inline-flex;align-items:center;gap:.8rem;padding:1rem 1.6rem .8rem;background:var(--spotlight);color:var(--on-spotlight);font-family:var(--font-display);font-size:1.8rem;line-height:1;letter-spacing:.06em;text-transform:uppercase}
 .press-photo__badge svg{width:1.4rem;height:1.4rem}
 .press-photo__credit{position:absolute;right:1.2rem;bottom:1rem;z-index:1;font-size:1.1rem;letter-spacing:.04em;color:rgba(242,237,218,.8)}
-.podcast .press-photo{aspect-ratio:1505/941}
+.podcast .press-photo{aspect-ratio:16/10}
 .press-photo:hover img,.article a:hover .press-photo img{transform:scale(1.04);filter:saturate(1.05)}
 .podcast .press-photo{width:calc(100% + 8rem);margin:-3.6rem -4rem 2rem}
 .article--photo a{padding-top:0}
 .article--photo .press-photo{margin-bottom:1.6rem}
-.articles{list-style:none;margin:0;padding:0}
+.articles{list-style:none;margin:0;padding:0;align-items:start}
 .article{border-bottom:.1rem solid var(--on-light-muted)}
 .article:first-child a{padding-top:0}
 .article a{display:grid;gap:.8rem;padding:2.4rem 0;color:var(--on-spotlight);text-decoration:none}
@@ -420,7 +424,9 @@ h1,h2,h3,p{margin:0}
 .article a:hover .article__title{text-decoration:underline;text-underline-offset:.25em}
 .article a:focus-visible{outline:.2rem solid var(--on-spotlight);outline-offset:.4rem}
 @media (max-width:767px){
-  .press{grid-template-columns:1fr;gap:4.8rem}
+  .press{gap:4.8rem}
+  .podcasts{grid-template-columns:1fr;gap:2.4rem}
+  .articles{grid-template-columns:1fr}
   .podcast{padding:2.8rem 2.4rem 3.2rem}
   .podcast .press-photo{width:calc(100% + 4.8rem);margin:-2.8rem -2.4rem 1.6rem}
   .press-photo__badge{left:1.6rem;bottom:1.6rem;font-size:1.6rem}
@@ -725,6 +731,20 @@ h1,h2,h3,p{margin:0}
       <div class="press">
         <div class="press__col">
           <p class="press__label">Listen</p>
+          <div class="podcasts">
+          <article class="podcast">
+            <a class="press-photo" href="https://podcasts.apple.com/fr/podcast/michael-rapaport-le-prix-dun-engagement/id1459541795?i=1000804735839" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="img/ruth-dizengoff-night.webp" alt="" width="1600" height="1067" loading="lazy">
+              <span class="press-photo__credit">Photo: Alon Gilboa</span>
+              <span class="press-photo__badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z" fill="currentColor"/></svg>Listen</span>
+            </a>
+            <p class="podcast__meta">Podcast &middot; Nov 29, 2026 &middot; In French</p>
+            <p class="podcast__show">Kan en Fran&ccedil;ais</p>
+            <p class="podcast__outlet">Kan, Israeli Public Broadcasting</p>
+            <h3 class="podcast__title" lang="fr">Michael Rapaport, le prix d&rsquo;un engagement</h3>
+            <p class="podcast__who">Interview with director <span class="nowrap">Ruth Berdah-Canet</span>.</p>
+            <a class="btn btn--spot podcast__btn" href="https://podcasts.apple.com/fr/podcast/michael-rapaport-le-prix-dun-engagement/id1459541795?i=1000804735839" target="_blank" rel="noopener">Listen <span aria-hidden="true">&#8599;</span></a>
+          </article>
           <article class="podcast">
             <a class="press-photo" href="https://www.timesofisrael.com/still-life-in-israel-in-film-am-i-cancelled-yet-michael-rapaport-makes-no-apologies/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
               <img src="https://static-cdn.toi-media.com/www/uploads/2026/11/3-11-e1795978271542.jpg" alt="" width="1505" height="941" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='img/rapaport-ruth-mural.webp'">
@@ -738,6 +758,7 @@ h1,h2,h3,p{margin:0}
             <p class="podcast__who">With Michael Rapaport and director <span class="nowrap">Ruth Berdah-Canet</span>. Interview by Jessica Steinberg.</p>
             <a class="btn btn--spot podcast__btn" href="https://www.timesofisrael.com/still-life-in-israel-in-film-am-i-cancelled-yet-michael-rapaport-makes-no-apologies/" target="_blank" rel="noopener">Listen <span aria-hidden="true">&#8599;</span></a>
           </article>
+          </div>
         </div>
         <div class="press__col">
           <p class="press__label">Read</p>
