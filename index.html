@@ -408,8 +408,8 @@ h1,h2,h3,p{margin:0}
 .press-card__who{font-size:1.4rem;line-height:1.4;color:var(--on-light-muted)}
 .press-card a:hover .press-card__photo img:first-child{transform:scale(1.04)}
 .press-card__photo--guest .press-card__badge{left:auto;right:1.2rem}
-.press-card__photo--guest .press-card__credit{right:auto;left:1rem;bottom:auto;top:.8rem}
-.press-card__photo .press-card__guest{position:absolute;left:-2%;bottom:0;width:auto;height:80%;object-fit:contain;transform:none;filter:drop-shadow(0 .6rem 1.4rem rgba(0,0,0,.45))}
+.press-card__photo--guest .press-card__credit{right:auto;left:1rem;bottom:.8rem;z-index:2}
+.press-card__photo .press-card__guest{position:absolute;left:calc(-2% - 3.8rem);bottom:0;width:auto;height:96%;object-fit:contain;transform:none;filter:drop-shadow(0 .6rem 1.4rem rgba(0,0,0,.45))}
 .press-card a:hover .press-card__title{text-decoration:underline;text-underline-offset:.2em}
 .press-card a:focus-visible{outline:.2rem solid var(--on-spotlight);outline-offset:.4rem}
 @media (max-width:991px){.press-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:3.2rem 2.4rem}}
