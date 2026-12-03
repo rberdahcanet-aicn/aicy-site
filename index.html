@@ -214,7 +214,8 @@ h1,h2,h3,p{margin:0}
 .premieres{margin-bottom:6.4rem}
 .btn--waitlist{font-size:2rem;padding:1.6rem 3.2rem;color:var(--ink);border-color:var(--ink)}
 .btn--waitlist:hover{color:var(--spotlight);border-color:var(--spotlight)}
-.premiere{display:flex;flex-direction:column;align-items:flex-start;gap:1.2rem;padding:3.6rem 4rem 4rem;background:var(--stage);color:var(--ink);border-top:.6rem solid var(--spotlight);text-align:left}
+.premiere{display:flex;flex-direction:column;align-items:flex-start;gap:1.2rem;padding:3.6rem 4rem 4rem;background:var(--stage);color:var(--ink);border-top:.6rem solid var(--spotlight);text-align:left;position:relative}
+.premiere__stamp{position:absolute;top:-1.8rem;right:3.2rem;z-index:2;padding:.9rem 2rem .7rem;border:.5rem solid var(--spotlight);color:var(--spotlight);background:var(--stage);font-family:var(--font-display);font-size:3.4rem;line-height:1;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;transform:rotate(8deg);box-shadow:inset 0 0 0 .1rem var(--spotlight)}
 .premiere__date{font-family:var(--font-display);font-size:3.2rem;line-height:1;letter-spacing:.02em;text-transform:uppercase;color:var(--spotlight)}
 .premiere__city{font-family:var(--font-display);font-weight:400;font-size:9.6rem;line-height:.9;text-transform:uppercase;color:var(--ink)}
 .premiere__kind{font-weight:500;font-size:1.5rem;letter-spacing:.16em;text-transform:uppercase;color:var(--spotlight);margin-bottom:.4rem}
@@ -239,6 +240,7 @@ h1,h2,h3,p{margin:0}
     linear-gradient(180deg,var(--paper) 0,var(--paper) 30rem,var(--smoke) 60rem,var(--bronze) 105rem,var(--curtain) 150rem,var(--stage) 185rem);
     background-blend-mode:normal,soft-light,normal}
   .premiere{padding:2.8rem 2.4rem 3.2rem}
+  .premiere__stamp{top:-1.4rem;right:1.6rem;font-size:2.4rem;border-width:.4rem;padding:.7rem 1.4rem .5rem}
   .premiere__city{font-size:6.4rem}
   .premiere__date{font-size:2.8rem}
   .premiere__text{font-size:1.7rem}
@@ -540,6 +542,7 @@ h1,h2,h3,p{margin:0}
     <p class="premieres__heading" id="premieres-heading"><span>Upcoming screenings just announced</span></p>
     <div class="premieres" aria-labelledby="premieres-heading">
       <article class="premiere">
+        <span class="premiere__stamp">Last tickets</span>
         <p class="premiere__date">Dec 10</p>
         <h2 class="premiere__city">Jerusalem</h2>
         <p class="premiere__kind">Premiere</p>
@@ -547,6 +550,7 @@ h1,h2,h3,p{margin:0}
         <a class="btn btn--spot premiere__btn" href="https://jer-cin.org.il/en/event/100190" target="_blank" rel="noopener">Buy tickets <span aria-hidden="true">&#8599;</span></a>
       </article>
       <article class="premiere">
+        <span class="premiere__stamp">Last tickets</span>
         <p class="premiere__date">Dec 14</p>
         <h2 class="premiere__city">Tel Aviv</h2>
         <p class="premiere__kind">Premiere special evening</p>
