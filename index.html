@@ -416,11 +416,18 @@ h1,h2,h3,p{margin:0}
 .press-card__photo .press-card__guest{position:absolute;left:auto;right:calc(-2% - 3.8rem);bottom:-7%;width:auto;height:96%;object-fit:contain;transform:none;filter:drop-shadow(0 .6rem 1.4rem rgba(0,0,0,.45))}
 .press-card a:hover .press-card__title{text-decoration:underline;text-underline-offset:.2em}
 .press-card a:focus-visible{outline:.2rem solid var(--on-spotlight);outline-offset:.4rem}
+.press-grid:not(.is-open) > .press-card:nth-child(n+5){display:none}
+.press-more{display:inline-flex;align-items:center;gap:.8rem;margin-top:3.2rem;padding:.8rem 0;background:none;border:0;border-bottom:.15rem solid currentColor;color:var(--on-spotlight);font:500 1.4rem/1 var(--font-sans);letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.press-more .arrow{display:inline-block;transition:transform .3s var(--ease)}
+.press-more[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.press-more[hidden]{display:none}
 @media (max-width:991px){.press-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:3.2rem 2.4rem}}
 @media (max-width:767px){
   .press-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1.6rem;margin:0 calc(var(--gutter) * -1);padding:0 var(--gutter) 1.2rem;scrollbar-width:none;scroll-padding-inline:var(--gutter)}
   .press-grid::-webkit-scrollbar{display:none}
   .press-card{flex:0 0 78%;scroll-snap-align:start}
+  .press-grid:not(.is-open) > .press-card:nth-child(n+5){display:block}
+  .press-more{display:none}
   .press-card__outlet{font-size:2.2rem}
 }
 
@@ -724,7 +731,16 @@ h1,h2,h3,p{margin:0}
           <h2 class="display h2" id="press-title" style="margin-top:1.6rem">In the press</h2>
         </div>
       </div>
-      <ul class="press-grid">
+      <ul class="press-grid" id="press-grid">
+        <li class="press-card">
+          <a href="https://www.jpost.com/israel-news/culture/article-917524" target="_blank" rel="noopener">
+            <span class="press-card__photo"><img src="https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/745663" alt="" width="1280" height="720" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='img/mike-speech.webp'"><span class="press-card__credit">Photo: The Jerusalem Post</span><span class="press-card__badge">Read <span aria-hidden="true">&#8599;</span></span></span>
+            <span class="press-card__meta">Article &middot; Dec 8, 2026</span>
+            <span class="press-card__outlet">The Jerusalem Post</span>
+            <span class="press-card__show">By Hannah Brown</span>
+            <span class="press-card__title">How Michael Rapaport got canceled and became Israel&rsquo;s funniest defender</span>
+          </a>
+        </li>
         <li class="press-card">
           <a href="https://radioj.media-j.com/podcast/138/le-rdv-culture-de-valerie-abecassis/episode/76226/le-festival-du-film-juif-de-jerusalem-theme-sur-leffacement-des-juifs" target="_blank" rel="noopener">
             <span class="press-card__photo press-card__photo--guest"><img src="https://u5ugzk5fbkegrgjn.public.blob.vercel-storage.com/podcast-headers/Le%20RDV%20culture%20de%20Val%C3%A9rie%20Ab%C3%A9cassis-RnhvPkdS45AhjmiDmwWvdfiE8bzJKx" alt="" width="1080" height="1080" loading="lazy" style="object-position:center 18%" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='img/ruth-dizengoff-night.webp'"><img class="press-card__guest" src="img/ruth-cutout.webp" alt="" width="694" height="700" loading="lazy"><span class="press-card__credit">Image: Radio J</span><span class="press-card__badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z" fill="currentColor"/></svg>Listen</span></span>
@@ -764,6 +780,7 @@ h1,h2,h3,p{margin:0}
           </a>
         </li>
       </ul>
+      <button class="press-more" type="button" aria-controls="press-grid" aria-expanded="false"><span class="press-more__label">More press</span> <span class="arrow" aria-hidden="true">&#8595;</span></button>
     </div>
   </section>
 
@@ -945,6 +962,17 @@ h1,h2,h3,p{margin:0}
       synBtn.setAttribute("aria-expanded", open ? "true" : "false");
       synBtn.querySelector(".more__label").textContent = open ? "Show less" : "Read the full synopsis";
       if (!open && synText.getBoundingClientRect().top < 0) synText.scrollIntoView({block: "start", behavior: "smooth"});
+    });
+  }
+
+  /* Press: show the 4 newest, "More press" reveals the rest */
+  var pg = document.getElementById("press-grid"), pm = document.querySelector(".press-more");
+  if (pg && pm) {
+    if (pg.children.length <= 4) pm.hidden = true;
+    pm.addEventListener("click", function(){
+      var open = pg.classList.toggle("is-open");
+      pm.setAttribute("aria-expanded", open ? "true" : "false");
+      pm.querySelector(".press-more__label").textContent = open ? "Show less" : "More press";
     });
   }
 
