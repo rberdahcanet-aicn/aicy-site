@@ -3,12 +3,39 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.amicancelledyetfilm.com/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image>
       <image:loc>https://www.amicancelledyetfilm.com/img/poster.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.amicancelledyetfilm.com/img/og-image.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/jerusalem/michael-rapaport-ruth-berdah-canet-jerusalem-cinematheque-full-house.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/jerusalem/michael-rapaport-ruth-berdah-canet-jerusalem-jewish-film-festival-qa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/jerusalem/michael-rapaport-ruth-berdah-canet-red-carpet-jerusalem.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/jerusalem/ruth-berdah-canet-michael-rapaport-qa-jerusalem.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/jerusalem/michael-rapaport-hanukkah-candles-jerusalem-jewish-film-festival.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/jerusalem/ruth-berdah-canet-director-jerusalem-jewish-film-festival.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/jerusalem/ruth-berdah-canet-michael-rapaport-selfie-jerusalem.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/jerusalem/michael-rapaport-jerusalem-jewish-film-festival.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/jerusalem/michael-rapaport-ben-ben-baruch-jerusalem.webp</image:loc>
     </image:image>
   </url>
 </urlset>
