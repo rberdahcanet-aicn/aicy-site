@@ -473,6 +473,15 @@ h1,h2,h3,p{margin:0}
   .lightbox{grid-template-columns:1fr;padding:1rem}.lightbox__nav{position:absolute;bottom:2rem}.lightbox__prev{left:2rem}.lightbox__next{right:2rem}
 }
 
+
+.gallery--preview{grid-auto-rows:26rem}
+.gallery--preview .g{grid-column:auto;grid-row:auto}
+.gallery--preview .g:nth-child(n+5){display:none}
+.gallery__more{margin-top:2.4rem;font-size:1.6rem;padding:1.2rem 2.2rem}
+.gallery__more:hover{color:var(--spotlight);border-color:var(--spotlight)}
+@media (max-width:991px){.gallery--preview{grid-auto-rows:20rem}}
+@media (max-width:767px){.gallery__more{width:100%}}
+
 /* ---------- press (haze block): compact cards ---------- */
 .press-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.4rem}
 .press-card a{display:flex;flex-direction:column;gap:.6rem;height:100%;color:var(--on-spotlight);text-decoration:none}
@@ -851,7 +860,7 @@ h1,h2,h3,p{margin:0}
         </div>
         <p class="gallery__meta">Dec 10, 2026 &middot; Jerusalem Cinematheque<br><span>Photos: Dana Bar Siman Tov</span></p>
       </div>
-      <ul class="gallery">
+      <ul class="gallery gallery--preview" id="gallery-jlm">
         <li class="g g--big"><a href="img/gallery/jerusalem/michael-rapaport-ruth-berdah-canet-jerusalem-cinematheque-full-house.webp" data-i="0"><img src="img/gallery/jerusalem/michael-rapaport-ruth-berdah-canet-jerusalem-cinematheque-full-house-sm.webp" alt="Michael Rapaport and director Ruth Berdah-Canet in front of a full house at the Jerusalem Cinematheque, Jerusalem Jewish Film Festival 2026" width="900" height="566" loading="lazy"></a></li>
         <li class="g g--wide"><a href="img/gallery/jerusalem/michael-rapaport-ruth-berdah-canet-jerusalem-jewish-film-festival-qa.webp" data-i="1"><img src="img/gallery/jerusalem/michael-rapaport-ruth-berdah-canet-jerusalem-jewish-film-festival-qa-sm.webp" alt="Michael Rapaport and director Ruth Berdah-Canet on stage with moderator Ben Ben Baruch at the Jerusalem Jewish Film Festival" width="900" height="600" loading="lazy"></a></li>
         <li class="g g--tall"><a href="img/gallery/jerusalem/michael-rapaport-ruth-berdah-canet-red-carpet-jerusalem.webp" data-i="2"><img src="img/gallery/jerusalem/michael-rapaport-ruth-berdah-canet-red-carpet-jerusalem-sm.webp" alt="Michael Rapaport and Ruth Berdah-Canet on the red carpet of Am I Cancelled Yet? in Jerusalem" width="695" height="900" loading="lazy"></a></li>
@@ -862,6 +871,7 @@ h1,h2,h3,p{margin:0}
         <li class="g"><a href="img/gallery/jerusalem/michael-rapaport-jerusalem-jewish-film-festival.webp" data-i="7"><img src="img/gallery/jerusalem/michael-rapaport-jerusalem-jewish-film-festival-sm.webp" style="object-position:center 22%" alt="Michael Rapaport talking with guests at the Jerusalem Jewish Film Festival" width="600" height="900" loading="lazy"></a></li>
         <li class="g"><a href="img/gallery/jerusalem/michael-rapaport-ben-ben-baruch-jerusalem.webp" data-i="8"><img src="img/gallery/jerusalem/michael-rapaport-ben-ben-baruch-jerusalem-sm.webp" alt="Michael Rapaport with moderator Ben Ben Baruch in Jerusalem" width="900" height="837" loading="lazy"></a></li>
       </ul>
+      <button class="btn btn--line gallery__more" type="button" aria-controls="gallery-jlm" aria-expanded="false" data-all="See all 9 photos">See all 9 photos <span class="arrow" aria-hidden="true">&#8595;</span></button>
     </div>
   </section>
   <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
@@ -1149,6 +1159,11 @@ h1,h2,h3,p{margin:0}
   })();
 
 
+
+  document.querySelectorAll(".gallery__more").forEach(function(b){
+    var g=document.getElementById(b.getAttribute("aria-controls"));
+    b.addEventListener("click",function(){var open=g.classList.toggle("gallery--preview")===false;b.setAttribute("aria-expanded",open);b.innerHTML=(open?"Show fewer photos":b.dataset.all)+' <span class="arrow" aria-hidden="true">'+(open?"&#8593;":"&#8595;")+'</span>';if(!open) g.scrollIntoView({block:"nearest"});});
+  });
   /* Host a screening: opens the request form. Sending gets connected to screenings@amicancelledyetfilm.com later. */
   (function(){
     var btn=document.querySelector(".host__open"), hf=document.getElementById("host-form"), hm=document.getElementById("host-msg");
