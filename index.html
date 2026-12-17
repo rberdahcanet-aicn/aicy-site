@@ -478,7 +478,7 @@ h1,h2,h3,p{margin:0}
 .gallery--preview .g{grid-column:auto;grid-row:auto}
 .gallery--preview .g:nth-child(n+5){display:none}
 .gallery__more{margin-top:2.4rem;font-size:1.6rem;padding:1.2rem 2.2rem}
-.gallery__more:hover{color:var(--spotlight);border-color:var(--spotlight)}
+.gallery__more:hover,.gallery__more:focus-visible{background:var(--spotlight);color:var(--on-spotlight);border-color:var(--spotlight)}
 @media (max-width:991px){.gallery--preview{grid-auto-rows:20rem}}
 @media (max-width:767px){.gallery__more{width:100%}}
 
@@ -871,7 +871,7 @@ h1,h2,h3,p{margin:0}
         <li class="g"><a href="img/gallery/jerusalem/michael-rapaport-jerusalem-jewish-film-festival.webp" data-i="7"><img src="img/gallery/jerusalem/michael-rapaport-jerusalem-jewish-film-festival-sm.webp" style="object-position:center 22%" alt="Michael Rapaport talking with guests at the Jerusalem Jewish Film Festival" width="600" height="900" loading="lazy"></a></li>
         <li class="g"><a href="img/gallery/jerusalem/michael-rapaport-ben-ben-baruch-jerusalem.webp" data-i="8"><img src="img/gallery/jerusalem/michael-rapaport-ben-ben-baruch-jerusalem-sm.webp" alt="Michael Rapaport with moderator Ben Ben Baruch in Jerusalem" width="900" height="837" loading="lazy"></a></li>
       </ul>
-      <button class="btn btn--line gallery__more" type="button" aria-controls="gallery-jlm" aria-expanded="false" data-all="See all 9 photos">See all 9 photos <span class="arrow" aria-hidden="true">&#8595;</span></button>
+      <button class="btn btn--line gallery__more" type="button" aria-controls="gallery-jlm" aria-expanded="false" data-all="See all photos">See all photos <span class="arrow" aria-hidden="true">&#8595;</span></button>
     </div>
   </section>
   <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
