@@ -313,7 +313,7 @@ h1,h2,h3,p{margin:0}
 
 
 /* ---------- host a screening ---------- */
-.host{border-top:.2rem solid var(--on-spotlight);margin-top:4.8rem;padding-top:4.8rem}
+.host{scroll-margin-top:2rem;border-top:.2rem solid var(--on-spotlight);margin-top:4.8rem;padding-top:4.8rem}
 #waitlist{padding-block:6.4rem}
 #waitlist .waitlist{gap:3.2rem 8rem}
 #waitlist .waitlist__intro,#waitlist .host__intro{gap:1.2rem}
@@ -595,7 +595,7 @@ h1,h2,h3,p{margin:0}
       <li><a href="#press">Press</a></li>
       <li><a href="#filmmakers">Filmmakers</a></li>
       <li><a href="#team">Team</a></li>
-      <li><a href="#waitlist">Waitlist</a></li>
+      <li><a href="#host">Host a screening</a></li>
     </ul>
     <a class="ig" href="https://www.instagram.com/amicancelledyetfilm/" target="_blank" rel="noopener">Instagram <span aria-hidden="true">&#8599;</span></a>
     <a class="btn btn--ink header__cta" href="#waitlist">Join the waitlist</a>
@@ -1157,7 +1157,9 @@ h1,h2,h3,p{margin:0}
     var tSel=document.getElementById("h-type"), tOther=document.getElementById("h-type-other");
     tSel.addEventListener("change",function(){var o=tSel.value==="Other";tOther.hidden=!o;tOther.required=o;if(o) tOther.focus();else tOther.value="";});
     hf.addEventListener("reset",function(){tOther.hidden=true;tOther.required=false;});
-    if(location.hash==="#host"){hf.classList.add("is-open");btn.setAttribute("aria-expanded","true");}
+    var openHost=function(){hf.classList.add("is-open");btn.setAttribute("aria-expanded","true");};
+    if(location.hash==="#host") openHost();
+    document.querySelectorAll('a[href="#host"]').forEach(function(a){a.addEventListener("click",openHost);});
     hf.addEventListener("submit",function(e){e.preventDefault();
       var bad=[].slice.call(hf.querySelectorAll("[required]")).filter(function(el){return el.type==="radio"?!hf.querySelector('input[name="'+el.name+'"]:checked'):!el.value.trim();});
       if(bad.length){hm.textContent="Please fill in the fields marked *.";bad[0].focus();return;}
