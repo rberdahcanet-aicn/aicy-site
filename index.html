@@ -313,8 +313,20 @@ h1,h2,h3,p{margin:0}
 
 
 /* ---------- host a screening ---------- */
-.host{border-top:.2rem solid var(--on-spotlight);padding-top:var(--section-y)}
-#waitlist{padding-bottom:0}
+.host{border-top:.2rem solid var(--on-spotlight);margin-top:4.8rem;padding-top:4.8rem}
+#waitlist{padding-block:6.4rem}
+#waitlist .waitlist{gap:3.2rem 8rem}
+#waitlist .waitlist__intro,#waitlist .host__intro{gap:1.2rem}
+#waitlist .form{gap:1rem}
+#waitlist .form__names{gap:1.2rem}
+#waitlist .form__field{gap:.6rem}
+#waitlist .form__input{padding:1.5rem 1.8rem}
+#waitlist .form__send{margin-top:.4rem}
+#waitlist .form__msg{min-height:0}
+#waitlist .form__msg:empty{display:none}
+#waitlist .btn--dark:hover,#waitlist .btn--dark:focus-visible{background:var(--spotlight);border-color:var(--spotlight);color:var(--on-spotlight)}
+#waitlist .btn--dark:hover .arrow,#waitlist .btn--dark:focus-visible .arrow{color:var(--on-spotlight)}
+@media (max-width:767px){#waitlist{padding-block:4.8rem}}
 .host__head{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4rem 8rem;align-items:center}
 .host__intro{display:grid;gap:2rem}
 .host__cta{justify-self:start}
@@ -322,11 +334,11 @@ h1,h2,h3,p{margin:0}
 .host__open .arrow{display:inline-block;transition:transform .25s}
 .host__open[aria-expanded="true"] .arrow{transform:rotate(90deg)}
 @media (max-width:991px){.host__head{grid-template-columns:minmax(0,1fr)}.host__cta{justify-self:stretch}.host__open{width:100%}}
-.host__form{display:none;margin-top:5.6rem;padding:4.8rem;background:var(--paper);border-top:.6rem solid var(--spotlight);gap:2.4rem}
+.host__form{display:none;margin-top:3.2rem;padding:3.6rem 4rem;background:var(--paper);border-top:.6rem solid var(--spotlight);gap:2.4rem}
 .host__form.is-open{display:grid}
 .host__form .form__box{border-color:var(--haze);background:#fff}
 .host__form .form__box:focus{border-color:var(--on-spotlight)}
-.host__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.4rem 2.4rem}
+.host__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8rem 2.4rem}
 .host__grid .span2{grid-column:1/-1}
 @media (max-width:767px){.host__grid{grid-template-columns:minmax(0,1fr)}.host__form{padding:3.2rem 2rem}}
 .host__form label .req{color:var(--bronze)}
