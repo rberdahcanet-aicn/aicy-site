@@ -1150,6 +1150,10 @@ h1,h2,h3,p{margin:0}
       var bad=[].slice.call(hf.querySelectorAll("[required]")).filter(function(el){return el.type==="radio"?!hf.querySelector('input[name="'+el.name+'"]:checked'):!el.value.trim();});
       if(bad.length){hm.textContent="Please fill in the fields marked *.";bad[0].focus();return;}
       if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(hf.email.value.trim())){hm.textContent="Enter a valid email address, like name@example.com.";hf.email.focus();return;}
+      var HOST_ENDPOINT="", TO="screenings@amicancelledyetfilm.com", f=hf.elements, g=function(n){var el=f[n];if(!el) return "";if(el.length&&!el.tagName){var c=hf.querySelector('input[name="'+n+'"]:checked');return c?c.value:"";}return el.type==="checkbox"?(el.checked?"Yes":"No"):el.value.trim();};
+      var type=g("organisation_type")==="Other"?"Other: "+g("organisation_type_other"):g("organisation_type");
+      var body=["Name: "+g("first_name")+" "+g("last_name"),"Email: "+g("email"),"Phone: "+g("phone"),"Organisation: "+g("organisation"),"Type: "+type,"City and country: "+g("location"),"Preferred date: "+g("preferred_date"),"Expected audience: "+g("audience"),"Q&A: "+g("qa"),"Add to waitlist: "+g("join_waitlist"),"","About the event:",g("message")].join("\n");
+      if(!HOST_ENDPOINT){location.href="mailto:"+TO+"?subject="+encodeURIComponent("Screening request: "+g("organisation"))+"&body="+encodeURIComponent(body);hm.textContent="Your email app is opening with your request ready. Just press Send. Or write to us at "+TO+".";return;}
       hm.textContent="Thank you! We'll be in touch soon.";hf.reset();
     });
   })();
