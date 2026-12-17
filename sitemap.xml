@@ -3,12 +3,54 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.amicancelledyetfilm.com/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://www.amicancelledyetfilm.com/img/poster.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.amicancelledyetfilm.com/img/og-image.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/full-house-qa-lev-cinema-tel-aviv-premiere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/ruth-berdah-canet-introduces-am-i-cancelled-yet-lev-cinema.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/michael-rapaport-laughing-audience-tel-aviv-premiere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/ruth-berdah-canet-michael-rapaport-red-carpet-tel-aviv-premiere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/ruth-berdah-canet-qa-tel-aviv-premiere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/michael-rapaport-basketball-we-appreciate-you-tel-aviv.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/michael-rapaport-embrace-tel-aviv-premiere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/ruth-berdah-canet-michael-rapaport-guests-red-carpet-tel-aviv.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/michael-rapaport-with-guests-tel-aviv-premiere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/michael-rapaport-fists-up-fan-tel-aviv-premiere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/standing-ovation-audience-tel-aviv-premiere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/michael-rapaport-with-guest-tel-aviv-premiere.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/am-i-cancelled-yet-posters-lev-cinema-tel-aviv.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.amicancelledyetfilm.com/img/gallery/tel-aviv/am-i-cancelled-yet-premiere-reception-lev-cinema-tel-aviv.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.amicancelledyetfilm.com/img/gallery/jerusalem/michael-rapaport-ruth-berdah-canet-jerusalem-cinematheque-full-house.webp</image:loc>
