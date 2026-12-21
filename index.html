@@ -1236,6 +1236,15 @@ h1,h2,h3,p{margin:0}
       var HOST_ENDPOINT="", TO="screenings@amicancelledyetfilm.com", f=hf.elements, g=function(n){var el=f[n];if(!el) return "";if(el.length&&!el.tagName){var c=hf.querySelector('input[name="'+n+'"]:checked');return c?c.value:"";}return el.type==="checkbox"?(el.checked?"Yes":"No"):el.value.trim();};
       var type=g("organisation_type")==="Other"?"Other: "+g("organisation_type_other"):g("organisation_type");
       var body=["Name: "+g("first_name")+" "+g("last_name"),"Email: "+g("email"),"Phone: "+g("phone"),"Organisation: "+g("organisation"),"Type: "+type,"City and country: "+g("location"),"Preferred date: "+g("preferred_date"),"Expected audience: "+g("audience"),"Q&A: "+g("qa"),"Add to waitlist: "+g("join_waitlist"),"","About the event:",g("message")].join("\n");
+      /* Waitlist box ticked: also sign them up in Kit, same form as "Join the waitlist" */
+      if(f.join_waitlist.checked&&WAITLIST_ENDPOINT){
+        var wd=new FormData();
+        wd.append("email_address",g("email"));wd.append("fields[first_name]",g("first_name"));wd.append("fields[last_name]",g("last_name"));
+        fetch(WAITLIST_ENDPOINT,{method:"POST",headers:{"Accept":"application/json"},body:wd,keepalive:true})
+          .then(function(r){if(!r.ok) throw new Error();return r.json().catch(function(){return {};});})
+          .then(function(res){if(res&&res.status&&res.status!=="success") throw new Error();hm.textContent+=" You're on the waitlist too.";})
+          .catch(function(){hm.textContent+=" We couldn't add you to the waitlist. Please use the Join the waitlist form above.";});
+      }
       if(!HOST_ENDPOINT){location.href="mailto:"+TO+"?subject="+encodeURIComponent("Screening request: "+g("organisation"))+"&body="+encodeURIComponent(body);hm.textContent="Your email app is opening with your request ready. Just press Send. Or write to us at "+TO+".";return;}
       hm.textContent="Thank you! We'll be in touch soon.";hf.reset();
     });
