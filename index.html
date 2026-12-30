@@ -225,6 +225,10 @@ h1,h2,h3,p{margin:0}
 @media (max-width:1100px){.premiere__stamp.premiere__stamp--card{font-size:2.2rem;max-width:none;white-space:nowrap}}
 @media (max-width:600px){.premiere__stamp.premiere__stamp--card{font-size:1.4rem;left:calc(100% + 1rem);max-width:11rem;white-space:normal;border-width:.3rem;padding:.6rem .9rem .45rem}}
 
+.premiere__stamp.premiere__stamp--big{font-size:3.3rem;border-width:.6rem;padding:1.2rem 2rem .9rem;white-space:nowrap;max-width:none;left:calc(100% - 5rem);z-index:3}
+@media (max-width:1300px){.premiere__stamp.premiere__stamp--big{font-size:2.85rem;left:calc(100% - 5.5rem)}}
+@media (max-width:1100px){.premiere__stamp.premiere__stamp--big{font-size:3.3rem;left:calc(100% + 2rem)}}
+@media (max-width:600px){.premiere__stamp.premiere__stamp--big{font-size:2.1rem;border-width:.45rem;padding:.8rem 1.3rem .6rem;max-width:none;white-space:nowrap;left:calc(100% - 2.4rem)}}
 .premieres .premiere .premiere__city:has(.premiere__stamp--card){margin-bottom:0}
 .premieres--three{grid-template-columns:repeat(3,minmax(0,1fr));max-width:128rem}
 .premieres--three .premiere{padding:3.2rem 3.2rem 3.6rem}
@@ -645,7 +649,7 @@ h1,h2,h3,p{margin:0}
     <div class="premieres premieres--three" aria-labelledby="premieres-heading">
       <article class="premiere premiere--show">
         <p class="premiere__date">Sat Jan 16 &middot; 7:30 pm</p>
-        <h2 class="premiere__city"><span class="premiere__word">Miami<span class="premiere__stamp premiere__stamp--card">Sold out</span></span></h2>
+        <h2 class="premiere__city"><span class="premiere__word">Miami<span class="premiere__stamp premiere__stamp--card premiere__stamp--big">Sold out</span></span></h2>
         <p class="premiere__kind">North American Premiere</p>
         <p class="premiere__text premiere__venue">Miami Theater Center</p>
         <p class="premiere__text">Michael Rapaport and director <span class="nowrap">Ruth Berdah-Canet</span> in attendance for an introduction and post-film conversation.</p>
@@ -660,7 +664,7 @@ h1,h2,h3,p{margin:0}
       </article>
       <article class="premiere premiere--show">
         <p class="premiere__date">Mon Jan 18 &middot; 7:30 pm</p>
-        <h2 class="premiere__city"><span class="premiere__word">Miami<span class="premiere__stamp premiere__stamp--card">Sold out</span></span></h2>
+        <h2 class="premiere__city"><span class="premiere__word">Miami<span class="premiere__stamp premiere__stamp--card premiere__stamp--big">Sold out</span></span></h2>
         <p class="premiere__kind">Encore screening</p>
         <p class="premiere__text premiere__venue">Michael-Ann Russell JCC</p>
         <a class="btn btn--spot premiere__btn" href="https://tickets.completeticketsolutions.com/MJF/Online/seatSelect.asp?createBO::WSmap=1&amp;BOparam::WSmap::loadBestAvailable::performance_ids=82A66004-9EAC-4842-9BDC-08D74C6BD2BA" target="_blank" rel="noopener">Get your tickets <span aria-hidden="true">&#8599;</span></a>
